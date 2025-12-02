@@ -1,0 +1,41 @@
+body{
+    background-color: #05203C;
+}
+
+.surhash{
+    width: 195px;
+    height: 35px; 
+    border-radius: 7px;
+    transition: all 0.2s ease;
+    text-align: center; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    &:hover{  
+        box-shadow: 0px 0px 5px;
+    }
+}
+
+
+#nu{
+    transition: all 0.2s;
+}
+
+
+#mbaku{
+    margin-bottom: 15px;
+}
+
+.nonem{
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url('../public/shutterstock_186964970-scaled.jpg');
+}
+.nonel {
+    width: 100%; /* kengligi containerga mos */
+    height: 919px; /* ekran balandligini to'liq oladi */
+    background-image: url('../src/assets/Ночной\ пейзаж\ с\ рекой\ и\ городом.png');
+    background-size: cover; /* rasm divni to'liq qamrab oladi */
+    background-repeat: no-repeat; /* rasm takrorlanmaydi */
+    background-position: center; /* rasm markazda bo'ladi */
+}
