@@ -1,41 +1,216 @@
-body{
+body {
     background-color: #05203C;
 }
 
-.surhash{
+#sign {
+    background-repeat: repeat;
+    background-size: cover;
+    background-image: url("../public/json/images/ai-generated-dramatic-sky-vibrant-colors-nature-beauty-in-panoramic-view-generated-by-ai-photo\ \(1\).jpg");
+}
+
+.surhash {
     width: 195px;
-    height: 35px; 
+    height: 35px;
     border-radius: 7px;
     transition: all 0.2s ease;
-    text-align: center; 
+    text-align: center;
     display: flex;
     justify-content: center;
     align-items: center;
-    &:hover{  
+
+    &:hover {
         box-shadow: 0px 0px 5px;
     }
 }
 
 
-#nu{
+#nu {
     transition: all 0.2s;
 }
 
 
-#mbaku{
+#mbaku {
     margin-bottom: 15px;
 }
 
-.nonem{
+.nonem {
     background-size: cover;
     background-repeat: no-repeat;
     background-image: url('../public/shutterstock_186964970-scaled.jpg');
 }
+
 .nonel {
-    width: 100%; /* kengligi containerga mos */
-    height: 919px; /* ekran balandligini to'liq oladi */
+    width: 100%;
+
+    height: 919px;
+
     background-image: url('../src/assets/Ночной\ пейзаж\ с\ рекой\ и\ городом.png');
-    background-size: cover; /* rasm divni to'liq qamrab oladi */
-    background-repeat: no-repeat; /* rasm takrorlanmaydi */
-    background-position: center; /* rasm markazda bo'ladi */
+    background-size: cover;
+
+    background-repeat: no-repeat;
+
+    background-position: center;
+
+}
+
+.activer {
+    background-image: url("../public/json/images/Rome-2023-Colosseum-Shutterstock-2120859782-Hybris.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer2 {
+    background-image: url("../public/json/images/cape-town-CAPETOWNTG0721-ab9c38ab115040b6b310705aac1f3151.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer3 {
+    background-image: url("../public/json/images/tower-bridge-in-london-getty-images.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer4 {
+    background-image: url("../public/json/images/tokyo-for-digital-nomads.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer5 {
+    background-image: url("../public/json/images/sydney-things-to-do-800x500-Sydney-Opera-House-8.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer6 {
+    background-image: url("../public/json/images/supima-511-wat-arun.01X.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer7 {
+    background-image: url("../public/json/images/summer-internship-prague-m2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer8 {
+    background-image: url("../public/json/images/istockphoto-509628540-612x612.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer9 {
+    background-image: url("../public/json/images/images (1).jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer10 {
+    background-image: url("../public/json/images/images.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer11 {
+    background-image: url("../public/json/images/hagia-sophia-sunset.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer12 {
+    background-image: url("../public/json/images/guanabara_bay.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer13 {
+    background-image: url("../public/json/images/ff38c53111aee0eea2a6f9f6c26dbc06.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer14 {
+    background-image: url("../public/json/images/cape-town-CAPETOWNTG0721-ab9c38ab115040b6b310705aac1f3151.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer15 {
+    background-image: url("../public/json/images/c2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer16 {
+    background-image: url("../public/json/images/billionairesrow-centralpark-evening.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer17 {
+    background-image: url("../public/json/images/beautiful-pink-fluffy-clouds-vibrant-sunset-sky-visual-display-dramatic-unreal-sky-with-cumulus-stratus-clouds-atmosphere-unknown-planet-with-pink-clouds-moon-planets-stars-ai-art_565632-16443.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.activer18 {
+    background-image: url("../public/json/images/Rome-2023-Colosseum-Shutterstock-2120859782-Hybris.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.isNaN {
+    transition: all 0.2s;
+
+    &:hover {
+        transform: scale(1.01);
+    }
+}
+
+
+
+.scrollbox::-webkit-scrollbar {
+    width: 8px;
+}
+
+.scrollbox::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 9999px;
+}
+
+.scrollbox::-webkit-scrollbar-thumb {
+    background: rgba(255, 0, 0, 0.5);
+    border-radius: 9999px;
+}
+
+.scrollbox::-webkit-scrollbar-thumb:hover {
+    background: rgba(206, 0, 0, 0.8);
+}
+
+
+.shodi {
+    background-image: url("https://wallpapers.com/images/hd/travel-hd-axhrsecphqby11wk.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
 }

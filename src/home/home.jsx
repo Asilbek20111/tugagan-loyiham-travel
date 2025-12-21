@@ -8,9 +8,11 @@ import Images5 from '../assets/India-Taj-Mahal-1.jpg'
 import Images6 from '../assets/umrah-cateogy-900x600.jpg'
 import Images7 from '../assets/Pyramids-Egypt-552.jpg'
 import Images8 from '../assets/Dubai-Travel-Guide-12-Important-Things-to-Know-Burj-Al-Arab-Hotel-1600x1067-1.jpg'
-
-import Footer from '../footer/Footer';
+import AOS from 'aos';
+import "aos/dist/aos.css";
 import Marquee from "react-fast-marquee";
+import { useEffect } from 'react'
+import Images9 from '../assets/rector.jpg'
 
 const marqueeImages = [
   Sac,
@@ -26,97 +28,159 @@ const marqueeImages = [
 ];
 
 export default function Home() {
+
+  useEffect(() => {
+    AOS.init({
+      duration: 500, 
+
+    });
+  }, []);
+
+
   return (
     <div className='w-full'>
-      {/* Hero Section */}
+
       <div className="nonem flex flex-col md:flex-row justify-around w-full pt-[200px] md:pt-[350px] h-auto md:h-[997px] px-4">
         <div className="w-full md:w-[640px] text-center md:text-start h-auto md:h-[500px] mb-8 md:mb-0">
           <h1 className="text-3xl md:text-5xl text-gray-300">welcome to the travel website</h1>
           <p className="text-xl md:text-3xl text-gray-400 mt-5 md:mt-[25px]">
-            This website provides you with all the conveniences for travel and through <br /> 
-            us you can buy tickets from any airport to <br /> any airport and we even have car travel <br /> 
+            This website provides you with all the conveniences for travel and through <br />
+            us you can buy tickets from any airport to <br /> any airport and we even have car travel <br />
             and train services!
           </p>
           <button className="mt-5 md:mt-[25px] w-[150px] h-[50px] bg-[#05203c79] rounded-[25px] text-white">in detail</button>
         </div>
 
         <div className="w-full md:w-[640px] h-[500px]">
-          {/* Desktop image or empty for spacing */}
+
         </div>
       </div>
 
-      {/* Destinations Section */}
-      <div className="mt-[50px] md:mt-[70px] px-4">
-        <h1 className="mb-14 text-center text-2xl sm:text-3xl md:text-4xl text-gray-200">
-          You can access these travel destinations through our website.
-        </h1>
+      <h1 className="mb-14 mt-14 text-center text-2xl sm:text-3xl md:text-4xl text-gray-200">
+        You can access these travel destinations through our website.
+      </h1>
+      <div className="p-6  min-h-screen">
+        <div className="m-auto grid max-w-[1597px] grid-cols-12 gap-4 auto-rows-[200px]">
 
-        {/* Card Function */}
-        {[
-          {
-            img: Sac,
-            title: "The Miami",
-            desc: `Miami is a vibrant city in Florida, famous for its sunny beaches, lively nightlife, 
-            and diverse culture. Tourists enjoy beautiful art deco buildings, delicious food, 
-            exciting water sports, and warm weather. Miami is perfect for relaxation, 
-            entertainment, and unforgettable travel experiences.`,
-            link: "https://www.miami.gov/Home"
-          },
-          {
-            img: Images,
-            title: "The Moscow",
-            desc: `Moscow, Russia’s capital, attracts travelers with its rich history 
-            and culture. Explore Red Square, St. Basil’s Cathedral, and the 
-            Kremlin. Enjoy museums, theaters, lively markets, and scenic river 
-            cruises. The city blends historic charm with modern life, offering 
-            vibrant nightlife, delicious cuisine, and beautiful parks.`,
-            link: "https://welcome.moscow/"
-          },
-          {
-            img: Images1,
-            title: "The Bhutan",
-            desc: `Bhutan is a small Himalayan kingdom known for its stunning landscapes, 
-            traditional Buddhist culture, and commitment to Gross National Happiness. 
-            Famous for monasteries, dzongs, and festivals, it preserves ancient traditions 
-            while embracing sustainable tourism.`,
-            link: "https://welcome.moscow/"
-          },
-          {
-            img: Images2,
-            title: "The Tokio",
-            desc: `Tokyo, Japan’s vibrant capital, blends ultra-modern skyscrapers with 
-            historic temples. Known for bustling districts like Shibuya and Shinjuku, it 
-            offers unique shopping, anime culture, and exquisite cuisine. Cherry blossoms, 
-            technology hubs, and lively festivals make Tokyo a dynamic city.`,
-            link: "https://www.gotokyo.org/"
-          },
-        ].map((card, index) => (
-          <div key={index} className="mb-14 flex flex-col md:flex-row text-gray-200 gap-4 items-center w-full max-w-[1569px] h-auto md:h-[450px] bg-[rgba(81,80,80,0.5)] rounded-[75px] mx-auto p-4 md:p-0">
-            <img src={card.img} alt={card.title} className='w-full md:w-[600px] rounded-t-[75px] md:rounded-s-[75px] h-[250px] md:h-[450px] object-cover' />
-            <div className='mt-4 md:mt-0 text-center md:text-start'>
-              <h1 className='text-2xl md:text-4xl'>{card.title}</h1>
-              <p className='mt-2 md:mt-5 text-lg md:text-2xl text-gray-400 whitespace-pre-line'>
-                {card.desc}
-              </p>
-              <div className='mt-2 md:mt-5'>
-                <a className='text-teal-400' href={card.link}>in details</a>
-              </div>
-            </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer col-span-6 row-span-2 bg-gray-800 rounded-lg p-4"> </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer2 col-span-3 row-span-1 bg-gray-700 rounded-lg p-4">  </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer3 col-span-3 row-span-1 bg-gray-600 rounded-lg p-4">  </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer4 col-span-3 row-span-1 bg-gray-600 rounded-lg p-4">  </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer5 col-span-3 row-span-1 bg-gray-600 rounded-lg p-4">  </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer6 col-span-3 row-span-1 bg-gray-600 rounded-lg p-4">  </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer7 col-span-6 row-span-2 bg-gray-600 rounded-lg p-4">  </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer8 col-span-3 row-span-1 bg-gray-600 rounded-lg p-4">  </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer9 col-span-3 row-span-1 bg-gray-600 rounded-lg p-4">  </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer10 col-span-3 row-span-1 bg-gray-600 rounded-lg p-4"> </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer12 col-span-6 row-span-2 bg-gray-600 rounded-lg p-4"> </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer13 col-span-3 row-span-1 bg-gray-600 rounded-lg p-4"> </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer14 col-span-3 row-span-1 bg-gray-600 rounded-lg p-4"> </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer15 col-span-6 row-span-2 bg-gray-600 rounded-lg p-4"> </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer16 col-span-6 row-span-2 bg-gray-600 rounded-lg p-4"> </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer17 col-span-3 row-span-1 bg-gray-600 rounded-lg p-4"> </div>
+          <div data-aos="fade-right"
+            data-aos-duration='4000'
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine" className=" activer18 col-span-3 row-span-1 bg-gray-600 rounded-lg p-4">
           </div>
-        ))}
+
+
+
+
+        </div>
+      </div>
+
+      <div className="mt-[50px] md:mt-[70px] px-4">
+
+
+
+
+      </div>
+      <div className="flex flex-col md:flex-row items-center bg-[#05203C] p-8 rounded-xl shadow-xl max-w-5xl mx-auto gap-8 hover:shadow-2xl transition-shadow duration-300">
+
+             
+        <div className="w-full md:w-1/3 overflow-hidden rounded-xl border-4 border-blue-500 shadow-lg">
+          <img
+            src={Images9}
+            alt="Company Leader"
+            className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-500"
+          />
+        </div>
+
+        <div className="w-full md:w-2/3 text-left">
+          <h1 className="text-3xl font-extrabold text-gray-200 mb-4">director of our company</h1>
+          <p className="text-gray-400 text-lg leading-relaxed">
+            A visionary leader with unwavering dedication and a remarkable ability to inspire everyone around them.
+            Their innovative thinking and strategic mindset drive the company forward, fostering a culture of excellence,
+            creativity, and collaboration. Under their guidance, the team achieves outstanding results and continuously
+            strives for growth and success. Their leadership is a perfect blend of wisdom, passion, and determination,
+            making them a true inspiration for the entire organization.
+          </p>
+          <a href="https://uic.group/">
+            <p className=' p-[5px] mt-3 bg-blue-500 w-[30%] text-center rounded-2xl text-[#ffffff]'>Kompaniyamiz haqida</p>
+          </a>
+        </div>
 
       </div>
 
-      {/* Marquee Section */}
-      <Marquee pauseOnHover speed={15} gradient gradientColor={[5,32,60]} className="mt-10 md:mt-20">
+
+      <Marquee pauseOnHover speed={15} gradient gradientColor={[5, 32, 60]} className="mt-10 md:mt-20">
         <div className='flex gap-2 sm:gap-3'>
-          {Array(30).fill(null).map(() => 
+          {Array(30).fill(null).map(() =>
             marqueeImages.map((img) => (
               <div key={crypto.randomUUID()} className='w-[100px] sm:w-[120px] md:w-[150px] h-[100px] sm:h-[120px] md:h-[150px] rounded-lg overflow-hidden'>
-                <img 
-                  src={img} 
-                  alt="" 
-                  className='w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-300 ease-in-out' 
+                <img
+                  src={img}
+                  alt=""
+                  className='w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-300 ease-in-out'
                 />
               </div>
             ))
@@ -124,15 +188,15 @@ export default function Home() {
         </div>
       </Marquee>
 
-      <Marquee pauseOnHover speed={15} direction='right' gradient gradientColor={[5,32,60]} className="mt-5 md:mt-5 gap-2 sm:gap-3">
+      <Marquee pauseOnHover speed={15} direction='right' gradient gradientColor={[5, 32, 60]} className="mt-5 md:mt-5 gap-2 sm:gap-3">
         <div className='flex gap-2 sm:gap-3'>
-          {Array(30).fill(null).map(() => 
+          {Array(30).fill(null).map(() =>
             marqueeImages.map((img) => (
               <div key={crypto.randomUUID()} className='w-[100px] sm:w-[120px] md:w-[150px] h-[100px] sm:h-[120px] md:h-[150px] rounded-lg overflow-hidden'>
-                <img 
-                  src={img} 
-                  alt="" 
-                  className='w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-300 ease-in-out' 
+                <img
+                  src={img}
+                  alt=""
+                  className='w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-300 ease-in-out'
                 />
               </div>
             ))
@@ -140,7 +204,7 @@ export default function Home() {
         </div>
       </Marquee>
 
-      
+
     </div>
   );
 }
