@@ -48,7 +48,6 @@ export default function Home() {
             us you can buy tickets from any airport to <br /> any airport and we even have car travel <br />
             and train services!
           </p>
-          <button className="mt-5 md:mt-[25px] w-[150px] h-[50px] bg-[#05203c79] rounded-[25px] text-white">in detail</button>
         </div>
 
         <div className="w-full md:w-[640px] h-[500px]">

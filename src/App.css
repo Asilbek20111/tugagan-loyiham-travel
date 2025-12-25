@@ -214,3 +214,66 @@ body {
     background-repeat: no-repeat;
     background-size: cover;
 }
+
+
+
+.loaders {
+    margin: auto;
+    position: absolute;
+    top: 500px;
+    left: 900px;
+    width: 150px;
+    height: 150px;
+    display: grid;
+    --c: #0000 calc(100% - 5px), #ffffff calc(100% - 4px) 96%, #0000;
+    background:
+        radial-gradient(farthest-side at bottom, var(--c)) 0 0,
+        radial-gradient(farthest-side at top, var(--c)) 100% 100%;
+    background-size: calc(50% + 2px) 50%;
+    background-repeat: no-repeat;
+    animation: l14 1.5s infinite linear;
+    z-index: 100;
+}
+
+.loaders:before,
+.loaders:after {
+    content: "";
+    grid-area: 1/1;
+    background: inherit;
+    animation: inherit;
+    animation-duration: 2s;
+}
+
+.loaders:after {
+    --s: -1;
+}
+
+@keyframes l14 {
+    100% {
+        transform: rotate(calc(var(--s, 1)*1turn))
+    }
+}
+
+
+
+
+.custom-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: #1f2933; 
+  border-radius: 10px;
+}
+
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #22c55e, #3b82f6);
+  border-radius: 10px;
+}
+
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #16a34a, #2563eb);
+}

@@ -35,26 +35,23 @@ export default function In() {
 
         <div className="flex w-[650px] flex-col justify-start">
           <h1 className=" mb-10 text-5xl font-bold">{Filterproduckt.title}</h1>
-          <div className="h-[250px] overflow-scroll">
-
-            <p>
-              {Filterproduckt.description}
-            </p>
-          </div>
+<div className="h-[250px] overflow-y-scroll custom-scroll">
+  <p>
+    {Filterproduckt.description}
+  </p>
+</div>
           <div>
-            <h1 className=" text-4xl mb-5 mt-7">This country's tourism rating</h1>
-            <div className=" w-full mb-5 mt-7 flex ">
-              <h1 className=" px-[25px] rounded-3xl h-[55px] flex items-center text-center text-3xl bg-[#112977]">{Filterproduckt.rating.rate}</h1>
-            </div>
-          </div>
-          <div>
-            <h1 className=" text-4xl  mb-5 ">This country's tourism count</h1>
-            <div className=" w-full mb-12 flex ">
-              <h1 className=" px-[25px] rounded-3xl h-[55px] flex items-center text-center text-3xl bg-[#112977]">{Filterproduckt.rating.count}</h1>
+            <h1 className=" text-4xl mb-5 mt-7">This country's tourism rating and count</h1>
+            <div className=" flex gap-3 justify-start mt-5 items-center">
+              <div className=" flex mb-6 justify-center items-center text-3xl w-[125px] h-[55px] rounded-md bg-blue-500">
+                <h1>{Filterproduckt.rating.rate}</h1>
+              </div>
+              <div className="mb-6 flex justify-center items-center text-3xl w-[125px] h-[55px] rounded-md bg-blue-500">
+                <h1>{Filterproduckt.rating.count}</h1>
+              </div>
             </div>
           </div>
           <Link to={"/salom"}>
-
             <button className=" w-full h-[45px] bg-green-500 rounded">about this travel destination...</button>
           </Link>
         </div>
