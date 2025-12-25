@@ -5,7 +5,6 @@ import Nav from './NavBar/Nav'
 import Footer from './footer/Footer'
 import Home from './home/home'
 import Explore from './Explore/Explore'
-import Book from './Book/Book'
 import Travel from './Travel/Travel'
 import Pg_notfound from './pg_notfound/Notfound'
 import Sign_in from './sing/sign-in'
@@ -64,7 +63,6 @@ function App() {
         { path: "Payments", element: <Payments /> },
         { path: "Payments/:id", element: <Set /> },
         { path: "/map", element: <Map/>}, 
-        { path: "Book", element: <Book /> },
         { path: "Travel", element: <Travel /> },
         { path: "sign-in", element: <Sign_in /> },
         { path: "sign-up", element: <Sign_up /> },
